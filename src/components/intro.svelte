@@ -3,7 +3,7 @@
 		<div class="flex items-center">
 			<div class="mr-3 hidden md:block md:text-9xl" aria-label="wave" title="wave">👋</div>
 			<div class="flex-1">
-				<p class="text-lg">
+				<p class="text-lg text-intro-text">
 					Hello! My name is <b>Thiago Amendola</b>. I'm a professional programmer with more than 8 years
 					of industry. My specialties are
 					<span class="skill-span text-base bg-rose-900">Gameplay</span>,

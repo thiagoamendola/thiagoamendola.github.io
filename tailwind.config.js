@@ -5,19 +5,20 @@ export default {
     extend: {
       colors: {
         // Navbar colors
-        'navbar-bg': '#d9e2ef',
-        'navbar-text': '#292524',
+        'navbar-bg': '#251d30',
+        'navbar-text': '#ffffff',
         'navbar-hover-text': '#94a3b8',
         'navbar-border': '#292524',
         'navbar-hover-border': '#94a3b8',
         // Intro colors
-        'intro-bg': '#d9e2ef',
+        'intro-bg': '#453657',
+        'intro-text': '#ffffff',
         // Project Card colors
-        'projects-bg': '#e8edf5',
-        'project-card-bg': '#d9e2ef',
-        'project-title': '#374151',
-        'project-description': '#4b5563',
-        'project-feature': '#4b5563',
+        'projects-bg': '#251d30',
+        'project-card-bg': '#453657',
+        'project-title': '#ffffff',
+        'project-description': '#ffffff',
+        'project-feature': '#ffffff',
         'project-itchio-bg': '#FA5C5C',
         'project-itchio-hover': '#881337',
         'project-github-bg': '#1f2937',
@@ -29,8 +30,9 @@ export default {
         'project-tag-bg': '#6b7280', // gray-500
         'project-tag-text': '#e5e7eb', // gray-200
         // Contact colors
-        'contacts-bg': '#d9e2ef',
-        'contacts-icon-github': '#36393f',
+        'contacts-bg': '#453657',
+        'contacts-text': '#ffffff',
+        'contacts-icon-github': '#d6d7da',
         'contacts-icon-linkedin': '#2563eb',
         'contacts-icon-itchio': '#fa5c5c',
         'contacts-icon-hover-github': '#212731',

@@ -34,7 +34,7 @@
 				</span>
 			{/if}
 		</div>
-		<p in:fade={{ delay: 200, duration: 600 }} class="mt-1 text-lg text-project-description">
+		<p in:fade={{ delay: 200, duration: 600 }} class="mt-1 text-lg text-project-description text-project-text">
 			{description}
 		</p>
 		<div class="my-2 flex-1 p-4 pr-10 rounded-lg">

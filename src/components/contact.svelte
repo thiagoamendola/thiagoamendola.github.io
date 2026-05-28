@@ -3,7 +3,7 @@
 </script>
 
 <div id="contact" class="always-visible px-5 py-3 pb-5 lg:px-8 bg-contacts-bg">
-	<h1 class="text-center mt-4">Contact</h1>
+	<h1 class="text-center mt-4 text-contacts-text">Contact</h1>
 
 	<div class="flex justify-center items-center bg-transparent mt-4">
 		<!-- Github -->
@@ -95,5 +95,5 @@
 		</a>
 	</div>
 
-	<p class="font-mono text-black text-right">Created using Svelte + Tailwind</p>
+	<p class="font-mono text-contacts-text text-right">Created using Svelte + Tailwind</p>
 </div>
