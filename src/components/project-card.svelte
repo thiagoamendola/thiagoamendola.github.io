@@ -15,7 +15,7 @@
 
 <div
 	in:fly={{ x: -200, duration: 600 }}
-	class="relative bg-project-card-bg rounded-2xl grid grid-cols-1 md:grid-cols-2 gap-0 mx-auto my-8 max-w-xl md:max-w-6xl overflow-hidden z-0"
+	class="relative bg-project-card-bg/50 rounded-2xl grid grid-cols-1 md:grid-cols-2 gap-0 mx-auto my-8 max-w-xl md:max-w-6xl overflow-hidden z-0"
 >
 	<!-- Text Column -->
 	<div class="flex flex-col p-8 z-10">
