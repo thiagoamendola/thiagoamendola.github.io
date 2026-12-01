@@ -72,6 +72,24 @@
 			openprocessing: 'https://openprocessing.org/sketch/744896',
 		}
 	};
+
+	const lightPuzzlesProject = {
+		title: 'Light Puzzles',
+		tag: 'Gamux',
+		description: 'Puzzle game involving light beam reflection using mirrors',
+		features: [
+			'Partnership with Unicamp’s Institute of Physics museum exposition, released for Android/Web with +30K views.',
+			'Used Unity to implemented light beam behavior, User Interface and game mechanics.',
+			"Designed 55 puzzle levels finetuned by player's learning curve and skill level",
+		],
+		image: 'https://img.itch.zone/aW1hZ2UvNTcwMDkvNTE2MDg0LnBuZw==/315x250%23c/vjDcXR.png',
+		video: '/videos/light-puzzles.mp4',
+		staticImage: true,
+		altText: 'Media of Light Puzzles project, where beams of light are reflected using mirrors.',
+		links: {
+			itchio: 'https://ticolol.itch.io/lightpuzzles',
+		}
+	};
 </script>
 
 <div id="personal-projects" class="always-visible relative mx-[14px] md:mx-0 px-5 lg:px-8 py-6">
@@ -80,8 +98,9 @@
 	{#if ready}
 		
 	<ProjectCard {...luarAssaultProject} />
-	<ProjectCard {...katazukeProject} />
 	<ProjectCard {...monsterMashProject} />
+	<ProjectCard {...katazukeProject} />
+	<ProjectCard {...lightPuzzlesProject} />
 	<ProjectCard {...godotLutProject} />
 
 	{/if}
