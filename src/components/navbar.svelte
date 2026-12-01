@@ -14,7 +14,7 @@
 	};
 </script>
 
-<div class="fixed z-10 w-full">
+<div class="fixed z-50 w-full">
 	<nav class="bg-navbar-bg p-6">
 		<div class="flex items-center justify-between flex-wrap max-w-6xl mx-auto">
 			<div class="flex items-center flex-shrink-0 text-navbar-text mr-6">

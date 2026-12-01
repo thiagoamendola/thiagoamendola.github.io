@@ -5,7 +5,7 @@ export default {
     extend: {
       colors: {
         // Navbar colors
-        'navbar-bg': '#251d30',
+        'navbar-bg': '#453657',
         'navbar-text': '#ffffff',
         'navbar-hover-text': '#94a3b8',
         'navbar-border': '#292524',
@@ -21,8 +21,8 @@ export default {
         'project-feature': '#ffffff',
         'project-itchio-bg': '#FA5C5C',
         'project-itchio-hover': '#881337',
-        'project-github-bg': '#1f2937',
-        'project-github-hover': '#000000', // black
+        'project-github-bg': '#111111',
+        'project-github-hover': '#1f2937', // black
         'project-openprocessing-bg': '#475569',
         'project-openprocessing-hover': '#1e293b',
         'project-instagram-bg': '#FF0069',

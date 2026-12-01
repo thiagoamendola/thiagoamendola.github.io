@@ -3,6 +3,7 @@
 	import Intro from '../components/intro.svelte';
 	import Projects from '../components/projects.svelte';
 	import Contact from '../components/contact.svelte';
+	import StarShower from '../components/star-shower.svelte';
 </script>
 
 <svelte:head>
@@ -14,12 +15,15 @@
 		<Navbar />
 	</div>
 
-	<div class="wrapper-content">
-		<Intro />
-	</div>
-
-	<div class="wrapper-content">
-		<Projects />
+	<div class="relative z-10 bg-projects-bg">
+		<StarShower />
+		<div class="wrapper-content">
+			<Intro />
+		</div>
+	
+		<div class="wrapper-content">
+			<Projects />
+		</div>
 	</div>
 
 	<div class="wrapper-content">
