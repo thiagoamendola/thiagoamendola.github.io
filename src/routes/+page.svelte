@@ -10,12 +10,12 @@
   <title>Thiago Amendola</title>
 </svelte:head>
 
-<div class="relative">
-	<div class="pb-20">
+<div class="relative flex min-h-screen flex-col">
+	<div class="shrink-0 pb-20">
 		<Navbar />
 	</div>
 
-	<div class="relative z-10 bg-projects-bg">
+	<main class="relative z-10 flex-1 bg-projects-bg">
 		<StarShower />
 		<div class="wrapper-content">
 			<Intro />
@@ -24,11 +24,11 @@
 		<div class="wrapper-content">
 			<Projects />
 		</div>
-	</div>
+	</main>
 
-	<div class="wrapper-content">
+	<footer class="wrapper-content shrink-0">
 		<Contact />
-	</div>
+	</footer>
 </div>
 
 <style>
