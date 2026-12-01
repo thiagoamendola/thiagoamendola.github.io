@@ -13,8 +13,6 @@
 	export let links = {};
 </script>
 
-<!-- Decrease width of entire div. Dead space should be on the side -->
-
 <div
 	in:fly={{ x: -200, duration: 600 }}
 	class="relative bg-project-card-bg rounded-2xl grid grid-cols-1 md:grid-cols-2 gap-0 mx-auto my-8 max-w-xl md:max-w-6xl overflow-hidden z-0"

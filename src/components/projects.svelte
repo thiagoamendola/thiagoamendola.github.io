@@ -74,7 +74,7 @@
 	};
 </script>
 
-<div id="personal-projects" class="always-visible relative px-5 lg:px-8 py-6">
+<div id="personal-projects" class="always-visible relative mx-[14px] md:mx-0 px-5 lg:px-8 py-6">
 	<h1 class="text-center text-project-title">Projects</h1>
 
 	{#if ready}
