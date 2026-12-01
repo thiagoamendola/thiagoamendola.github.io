@@ -19,7 +19,7 @@
 
 <div class="fixed z-50 w-full">
 	<nav
-		class="p-6 transition-colors duration-1000 motion-reduce:transition-none"
+		class="p-4 md:p-6 transition-colors duration-1000 motion-reduce:transition-none"
 		class:bg-navbar-bg={scrollY > 0}
 	>
 		<div class="flex items-center justify-between flex-wrap max-w-6xl mx-auto">
