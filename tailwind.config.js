@@ -8,7 +8,7 @@ export default {
         'navbar-bg': '#453657',
         'navbar-text': '#ffffff',
         'navbar-hover-text': '#94a3b8',
-        'navbar-border': '#292524',
+        'navbar-border': '#ffffff',
         'navbar-hover-border': '#94a3b8',
         // Intro colors
         'intro-bg': '#453657',

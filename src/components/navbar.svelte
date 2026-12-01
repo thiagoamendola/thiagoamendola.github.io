@@ -2,6 +2,7 @@
 	import { fly } from 'svelte/transition';
 
 	let isMenuOpen = false;
+	let scrollY = 0;
 
 	const handleMenuButtonClick = () => {
 		isMenuOpen = !isMenuOpen;
@@ -14,8 +15,13 @@
 	};
 </script>
 
+<svelte:window bind:scrollY />
+
 <div class="fixed z-50 w-full">
-	<nav class="bg-navbar-bg p-6">
+	<nav
+		class="p-6 transition-colors duration-1000 motion-reduce:transition-none"
+		class:bg-navbar-bg={scrollY > 0}
+	>
 		<div class="flex items-center justify-between flex-wrap max-w-6xl mx-auto">
 			<div class="flex items-center flex-shrink-0 text-navbar-text mr-6">
 				<h1 class="font-semibold tracking-tight"><a href="/">Thiago Amendola</a></h1>

@@ -11,11 +11,10 @@
 </svelte:head>
 
 <div class="relative flex min-h-screen flex-col">
-	<div class="shrink-0 pb-20">
-		<Navbar />
-	</div>
-
 	<main class="relative z-10 flex-1 bg-projects-bg">
+		<div class="shrink-0 pb-20">
+			<Navbar />
+		</div>
 		<StarShower />
 		<div class="wrapper-content">
 			<Intro />
